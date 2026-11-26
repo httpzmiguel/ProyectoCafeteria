@@ -1,0 +1,12 @@
+@startuml
+interface Observer
+interface OrderState
+class Order
+class NotifierObserver
+class Combo
+class "Combo.Builder" as ComboBuilder
+Observer <|.. NotifierObserver
+Order --> Observer
+Order --> OrderState
+ComboBuilder --> Combo
+@enduml

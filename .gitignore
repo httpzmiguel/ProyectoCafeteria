@@ -1,0 +1,5 @@
+/target/
+/.github/modernize/
+/data/cafeteria.xlsx
+/data/usuarios.csv
+/data/~$*.xlsx

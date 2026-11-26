@@ -1,0 +1,12 @@
+@startuml
+actor Cajero
+Cajero -> CafeSwing : seleccionar producto
+CafeSwing -> CafeService : createOrder(items)
+CafeService -> Order : notifyObservers()
+Order -> NotifierObserver : update(order)
+Cajero -> CafeSwing : avanzar pedido
+CafeSwing -> CafeService : advanceOrder(order)
+CafeService -> Order : advance()
+Order -> OrderState : next()
+Order -> NotifierObserver : notifyObservers()
+@enduml

@@ -1,0 +1,11 @@
+@startuml
+interface PromotionStrategy
+class NoPromotion
+class PercentagePromotion
+class HappyHourPromotion
+class CafeService
+PromotionStrategy <|.. NoPromotion
+PromotionStrategy <|.. PercentagePromotion
+PromotionStrategy <|.. HappyHourPromotion
+CafeService o-- PromotionStrategy
+@enduml

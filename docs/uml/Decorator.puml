@@ -1,0 +1,10 @@
+@startuml
+interface Product
+class MenuProduct
+abstract class ProductDecorator
+class AdditionDecorator
+Product <|.. MenuProduct
+Product <|.. ProductDecorator
+ProductDecorator <|-- AdditionDecorator
+ProductDecorator o-- Product
+@enduml

@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Ejecutar POS por consola",
+            "request": "launch",
+            "mainClass": "com.cafeteria.ui.CafeConsole",
+            "projectName": "pos-cafeteria"
+        },
+        {
+            "type": "java",
+            "name": "Ejecutar POS con interfaz grafica",
+            "request": "launch",
+            "mainClass": "com.cafeteria.ui.CafeSwing",
+            "projectName": "pos-cafeteria"
+        }
+    ]
+}

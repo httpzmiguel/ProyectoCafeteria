@@ -1,0 +1,12 @@
+@startuml
+package com.cafeteria.model
+package com.cafeteria.pattern
+package com.cafeteria.service
+package com.cafeteria.ui
+
+com.cafeteria.ui.CafeConsole --> com.cafeteria.service.CafeService
+com.cafeteria.ui.CafeSwing --> com.cafeteria.service.CafeService
+com.cafeteria.service.CafeService --> com.cafeteria.model
+com.cafeteria.service.CafeService --> com.cafeteria.pattern
+com.cafeteria.model.Order --> com.cafeteria.pattern.Observer
+@enduml
